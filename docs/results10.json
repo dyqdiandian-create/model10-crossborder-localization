@@ -1,0 +1,120 @@
+[
+ {
+  "model": "10",
+  "provider": "OVHcloud AI Endpoints (anonymous)",
+  "base_model": "Qwen3.8-27B",
+  "qid": 1,
+  "prompt": "翻译:把中文商品标题'304不锈钢保温杯 500ml 大容量 便携水杯 防漏设计'译为英文、日文、德文,各给一个本地化版本,保留 304 / 500ml 等规格数字原样。",
+  "status": "ok",
+  "mechanical_checks": {
+   "规格数字 304 与 500ml 是否原样保留": true
+  },
+  "output": "- **英文**：304 Stainless Steel Insulated Water Bottle 500ml Large Capacity Portable Leak-Proof Design  \n- **日文**：304 ステンレス 保温ボトル 500ml 大容量 携帯用 漏れ防止設計  \n- **德文**：304 Edelstahl Thermobecher 500ml Große Kapazität Tragbar Auslaufsicheres Design",
+  "finish_reason": "stop",
+  "usage": {
+   "prompt_tokens": 176,
+   "completion_tokens": 647,
+   "total_tokens": 823,
+   "completion_tokens_details": {
+    "reasoning_tokens": 556
+   }
+  },
+  "latency_s": 4.79,
+  "attempts": 1,
+  "error": null
+ },
+ {
+  "model": "10",
+  "provider": "OVHcloud AI Endpoints (anonymous)",
+  "base_model": "Qwen3.8-27B",
+  "qid": 2,
+  "prompt": "翻译:商品详情句'采用双层真空隔热技术,保温 12 小时,保冷 24 小时。'译为英文,要求符合亚马逊美式表达。",
+  "status": "ok",
+  "mechanical_checks": {
+   "12 小时与 24 小时是否保留": true
+  },
+  "output": "推荐翻译（亚马逊美式表达）：\n\n**Double-wall vacuum insulation keeps drinks hot for 12 hours and cold for 24 hours.**\n\n如需更偏亚马逊卖点风格，也可用：\n\n**Double-Wall Vacuum Insulation: Keeps beverages hot for 12 hours and cold for 24 hours.**",
+  "finish_reason": "stop",
+  "usage": {
+   "prompt_tokens": 152,
+   "completion_tokens": 440,
+   "total_tokens": 592,
+   "completion_tokens_details": {
+    "reasoning_tokens": 370
+   }
+  },
+  "latency_s": 5.0,
+  "attempts": 2,
+  "error": null
+ },
+ {
+  "model": "10",
+  "provider": "OVHcloud AI Endpoints (anonymous)",
+  "base_model": "Qwen3.8-27B",
+  "qid": 3,
+  "prompt": "客服:德国买家问'Wann wird meine Bestellung geliefert? Ich habe vor 5 Tagen bestellt.'用德语回一封简短客服草稿,说明查询后 2 天内送达。",
+  "status": "ok",
+  "mechanical_checks": {
+   "德语回复提示词(出现 Lieferung/Bestellung/Tagen 之一)": true
+  },
+  "output": "**德语客服草稿：**\n\nHallo,\n\nvielen Dank für Ihre Nachricht. Wir haben Ihre Bestellung geprüft. Sie wird innerhalb von 2 Tagen zugestellt.\n\nMit freundlichen Grüßen  \nIhr Kundenservice-Team",
+  "finish_reason": "stop",
+  "usage": {
+   "prompt_tokens": 153,
+   "completion_tokens": 394,
+   "total_tokens": 547,
+   "completion_tokens_details": {
+    "reasoning_tokens": 345
+   }
+  },
+  "latency_s": 3.17,
+  "attempts": 1,
+  "error": null
+ },
+ {
+  "model": "10",
+  "provider": "OVHcloud AI Endpoints (anonymous)",
+  "base_model": "Qwen3.8-27B",
+  "qid": 4,
+  "prompt": "客服:美国买家说'The cup leaks from the lid.'用英文回一封道歉+补发方案草稿。",
+  "status": "ok",
+  "mechanical_checks": {
+   "英文道歉+补发提示词(出现 apolog/sorry/replacement/reship 之一,不分大小写)": true
+  },
+  "output": "英文草稿：\n\n**Subject:** We're sorry about the leak – replacement lid\n\nHi,\n\nWe're sorry to hear that your cup is leaking from the lid. We'd like to make this right.\n\nWe can send you a replacement lid free of charge. Please reply with your current shipping address, and we will arrange the replacement as soon as possible. If you would prefer a full cup replacement or a refund instead, please let us know.\n\nThank you for your understanding.\n\nBest regards,  \nCustomer Support",
+  "finish_reason": "stop",
+  "usage": {
+   "prompt_tokens": 139,
+   "completion_tokens": 809,
+   "total_tokens": 948,
+   "completion_tokens_details": {
+    "reasoning_tokens": 700
+   }
+  },
+  "latency_s": 5.28,
+  "attempts": 2,
+  "error": null
+ },
+ {
+  "model": "10",
+  "provider": "OVHcloud AI Endpoints (anonymous)",
+  "base_model": "Qwen3.8-27B",
+  "qid": 5,
+  "prompt": "评论聚合:10 条英文评论(6 好评提保温好、2 差评说盖子漏水、2 条说颜色与图片不符),输出情感分布与前三条改进建议。",
+  "status": "ok",
+  "mechanical_checks": {},
+  "output": "## 情感分布（共 10 条英文评论）\n\n| 情感类型 | 数量 | 占比 | 主要反馈 |\n|---|---:|---:|---|\n| 正面 | 6 | 60% | 保温效果好 |\n| 负面 | 4 | 40% | 盖子漏水 2 条；颜色与图片不符 2 条 |\n\n## 前三条改进建议\n\n1. **优先解决盖子漏水问题**  \n   检查盖子密封圈、螺纹结构和装配工艺，增加出厂防漏抽检；在详情页补充“防漏使用方式”和售后处理方案。\n\n2. **降低颜色与图片不符的投诉**  \n   优化主图与详情页颜色展示，增加实拍图、自然光图或色差说明；如存在批次色差，需在商品页明确标注。\n\n3. **放大“保温好”的核心卖点**  \n   在标题、主图和客服话术中突出保温表现，例如“保温效果好”“适合长时间携带饮品”；可结合好评内容提升转化与复购。",
+  "finish_reason": "stop",
+  "usage": {
+   "prompt_tokens": 157,
+   "completion_tokens": 604,
+   "total_tokens": 761,
+   "completion_tokens_details": {
+    "reasoning_tokens": 368
+   }
+  },
+  "latency_s": 3.76,
+  "attempts": 1,
+  "error": null
+ }
+]
