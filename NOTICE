@@ -1,4 +1,4 @@
 Design base model: Qwen3.5-27B (weights belong to their respective owners; not included here).
 This repository contains original prompts, a runner script and synthetic trial records
-by Dai Yuanquan / Ruchen Team, licensed under MIT. Trial run 2026-12-12 used an
+by wdd, licensed under MIT. Trial run 2026-12-12 used an
 approximate base (Qwen3.8-27B via OVHcloud anonymous endpoints), not the design base weights.
